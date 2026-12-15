@@ -61,7 +61,6 @@ public E removeLast(){
     size--;
     return delete;
 }
-
 public E getLast(){
         return tail.getData();
     }
