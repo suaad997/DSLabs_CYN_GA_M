@@ -2,10 +2,16 @@ package CircularLinkedList;
 
 import SinglyLinkedList.SinglyLinkedList;
 
-public class CircularLinkedList {
+public class CircularLinkedList<E> {
+private Node<E> tail;
+private int size;
 
+public CircularLinkedList() {
+        tail=null;
+        size=0;
+    }
 
-class Node<E> {
+    class Node<E> {
     private E data;
     private Node<E> next;
 
