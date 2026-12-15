@@ -10,8 +10,41 @@ public CircularLinkedList() {
         tail=null;
         size=0;
     }
+public int size(){
+    return size;
+}
+public boolean isEmpty(){
+    return size()==0;
+}
+public void addFirst(E data){
+    if(isEmpty()){
+        Node<E> newNode=new Node(data,null);
+        tail=newNode;
+        newNode.setNext(tail);
+    }
+    else {
+        Node<E> newNode=new Node(data,tail.getNext());
+        tail.setNext(newNode);
 
-    class Node<E> {
+    }
+    size++;
+}
+public void addLast(E data){
+    addFirst(data);
+    tail=tail.getNext();
+}
+public E getFirst(){
+    if (isEmpty())return null;
+    return tail.getNext().getData();
+}
+public E getLast(){
+        if (isEmpty())return null;
+        return tail.getData();
+    }
+
+
+
+class Node<E> {
     private E data;
     private Node<E> next;
 

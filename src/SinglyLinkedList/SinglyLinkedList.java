@@ -20,6 +20,7 @@ public void addFirst(E data){
     size++;
 }
 public E getFirst(){
+    if (isEmpty())return null;
     return head.getData();
 }
 public E removeFirst(){
@@ -61,8 +62,10 @@ public E removeLast(){
     size--;
     return delete;
 }
-public E getLast(){
-        return tail.getData();
+public E getLast()
+{    if (isEmpty())return null;
+
+    return tail.getData();
     }
 public void display(){
     Node<E> temp=head;
