@@ -62,10 +62,9 @@ public E removeLast(){
     size--;
     return delete;
 }
-public E getLast()
-{    if (isEmpty())return null;
-
-    return tail.getData();
+public E getLast(){
+   if (isEmpty())return null;
+   return tail.getData();
     }
 public void display(){
     Node<E> temp=head;
