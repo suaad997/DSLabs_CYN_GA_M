@@ -1,7 +1,5 @@
 package CircularLinkedList;
 
-import SinglyLinkedList.SinglyLinkedList;
-
 public class CircularLinkedList<E> {
 private Node<E> tail;
 private int size;
